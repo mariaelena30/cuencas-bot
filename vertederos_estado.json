@@ -2,31 +2,26 @@
   "vertederos": {
     "itaipu": {
       "nombre": "Itaipú",
-      "estado": "ABIERTO",
-      "fecha_evento": "2026-11-27T15:22:10+00:00",
-      "dias_desde_evento": 1,
-      "titular_fuente": "Yacyretá abrió sus compuertas y Goya sigue en alerta - Identidad Correntina",
-      "link_fuente": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVjNrUVhWc093T3JLUFhqWnlreGoyYm9fOGJzcUtyaUNoYTN6NlJUYm5FdFBwZ182NDlsb1NwcFJNMHJrT1J6bXMxREhBSl9iaEtCcjg2TEFtekpmQ0k2NDNGTE56d3pxOWlrVzE2MGV6ZHJyeXVtUG9aWDhEUUhCLTFVd0taR01DWEJrN2NvMnBXclkzQnpfS05vNThLVjZRYUFBVno2UHNnc2c?oc=5",
-      "dias_hasta_corrientes_aprox": "4 a 7 dias",
-      "ultima_verificacion": "2026-11-29T14:46:32.721163+00:00"
+      "estado": "DESCONOCIDO",
+      "error": "No se pudo consultar noticias: HTTP Error 429: Too Many Requests",
+      "ultima_verificacion": "2026-11-29T23:31:17.346000+00:00"
     },
     "yacyreta": {
       "nombre": "Yacyretá",
       "estado": "ABIERTO",
       "fecha_evento": "2026-11-27T20:51:34+00:00",
-      "dias_desde_evento": 1,
+      "dias_desde_evento": 2,
       "titular_fuente": "Yacyretá abrió compuertas y el río Paraná crecerá de forma acelerada - Radio Facundo Quiroga",
       "link_fuente": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdjBSZHVhU2RLVjBXQy1IeW9BeVhqQzRCN1FVMG8tSjRGZXBlTTVkSnVtM29RN2R3Tm1SdWc1TWlxeU9HVWdNTW0tUUFaaWVDdDBYTFNpSVhHVXEwd1l2cjA4YVJoVU5GMk1GWURNcXZuWjBITmVYUk1TcFZWNHh4enFnaW9scnVCRlJFbTZ2NkdwYnd0VVFBU1FHZDg?oc=5",
       "dias_hasta_corrientes_aprox": "1 a 3 dias",
-      "ultima_verificacion": "2026-11-29T14:46:33.309019+00:00"
+      "ultima_verificacion": "2026-11-29T23:31:17.817258+00:00"
     }
   },
   "alerta_temprana": {
     "hay_alerta": true,
     "avisos": [
-      "Itaipú abrió vertedero hace 1 día(s) — posible subida del Paraná en Corrientes/Chaco en 4 a 7 dias.",
-      "Yacyretá abrió vertedero hace 1 día(s) — posible subida del Paraná en Corrientes/Chaco en 1 a 3 dias."
+      "Yacyretá abrió vertedero hace 2 día(s) — posible subida del Paraná en Corrientes/Chaco en 1 a 3 dias."
     ]
   },
-  "actualizado": "2026-11-29T14:46:33.309041+00:00"
+  "actualizado": "2026-11-29T23:31:17.817276+00:00"
 }
