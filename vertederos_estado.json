@@ -2,31 +2,30 @@
   "vertederos": {
     "itaipu": {
       "nombre": "Itaipú",
-      "estado": "ABIERTO",
-      "fecha_evento": "2026-11-27T15:22:10+00:00",
+      "estado": "CERRADO",
+      "fecha_evento": "2026-11-28T19:56:54+00:00",
       "dias_desde_evento": 4,
-      "titular_fuente": "Yacyretá abrió sus compuertas y Goya sigue en alerta - Identidad Correntina",
-      "link_fuente": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVjNrUVhWc093T3JLUFhqWnlreGoyYm9fOGJzcUtyaUNoYTN6NlJUYm5FdFBwZ182NDlsb1NwcFJNMHJrT1J6bXMxREhBSl9iaEtCcjg2TEFtekpmQ0k2NDNGTE56d3pxOWlrVzE2MGV6ZHJyeXVtUG9aWDhEUUhCLTFVd0taR01DWEJrN2NvMnBXclkzQnpfS05vNThLVjZRYUFBVno2UHNnc2c?oc=5",
+      "titular_fuente": "Alerta en las Cataratas del Iguazú: el río multiplicó su caudal y cerraron un acceso turístico - Radio Mitre",
+      "link_fuente": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUzdETEpkRWx2a1llQTh4QlpsWkdhT0oydm55U0RiLXYxUWptdkpPcGliQmJOc2o3NHFSMHVUbkJvandJeFBQUGFXaVhKMVozT05Qa1NRVmNaMUx6SFNJbl9oTlpoY1c1aURZcVNnVlJ1ZkNkSkYxTEFzQ1pYY0x1bHV4bXd5eXlkUkZDV0Vtd0hsVjNsNkcycEQyUmV3MFJwLVhseVh1SXBGVUhpZFFBdnAxQ0RCUTB4QmdPNHRTeW44TjhFYTkzNGNVaHJIQjdlelVR?oc=5",
       "dias_hasta_corrientes_aprox": "4 a 7 dias",
-      "ultima_verificacion": "2026-12-02T09:48:00.581211+00:00"
+      "ultima_verificacion": "2026-12-03T14:10:19.618718+00:00"
     },
     "yacyreta": {
       "nombre": "Yacyretá",
       "estado": "ABIERTO",
-      "fecha_evento": "2026-11-27T20:51:34+00:00",
-      "dias_desde_evento": 4,
-      "titular_fuente": "Yacyretá abrió compuertas y el río Paraná crecerá de forma acelerada - Radio Facundo Quiroga",
-      "link_fuente": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdjBSZHVhU2RLVjBXQy1IeW9BeVhqQzRCN1FVMG8tSjRGZXBlTTVkSnVtM29RN2R3Tm1SdWc1TWlxeU9HVWdNTW0tUUFaaWVDdDBYTFNpSVhHVXEwd1l2cjA4YVJoVU5GMk1GWURNcXZuWjBITmVYUk1TcFZWNHh4enFnaW9scnVCRlJFbTZ2NkdwYnd0VVFBU1FHZDg?oc=5",
+      "fecha_evento": "2026-11-27T15:10:37+00:00",
+      "dias_desde_evento": 5,
+      "titular_fuente": "Yacyretá abrió nuevamente sus 18 compuertas y sube el río Paraná en Ituzaingó - Energía Online",
+      "link_fuente": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGNrOW5PNTExbl9qN09GeUFJM2U5YThfaC1pSVdyMGtoYWhPVEZEcnF3WmlDejNuWXROSkFoSWI4ZG1kQm93eTJfMVhLRHZOY01iQjZ3ell5X1BmcktkMGNVcm1lMDJyaEJJdDVBRl9ucXF2c192XzUzbjJiZlYzaFNfaHp5aVhlNGYwMUE0bFI2LS10TUs4UlZxeGFTYkgzc3RrcHY5T3RUdjQ?oc=5",
       "dias_hasta_corrientes_aprox": "1 a 3 dias",
-      "ultima_verificacion": "2026-12-02T09:48:00.884813+00:00"
+      "ultima_verificacion": "2026-12-03T14:10:20.212442+00:00"
     }
   },
   "alerta_temprana": {
     "hay_alerta": true,
     "avisos": [
-      "Itaipú abrió vertedero hace 4 día(s) — posible subida del Paraná en Corrientes/Chaco en 4 a 7 dias.",
-      "Yacyretá abrió vertedero hace 4 día(s) — posible subida del Paraná en Corrientes/Chaco en 1 a 3 dias."
+      "Yacyretá abrió vertedero hace 5 día(s) — posible subida del Paraná en Corrientes/Chaco en 1 a 3 dias."
     ]
   },
-  "actualizado": "2026-12-02T09:48:00.884837+00:00"
+  "actualizado": "2026-12-03T14:10:20.212464+00:00"
 }
