@@ -2,13 +2,9 @@
   "vertederos": {
     "itaipu": {
       "nombre": "Itaipú",
-      "estado": "CERRADO",
-      "fecha_evento": "2026-11-28T19:56:54+00:00",
-      "dias_desde_evento": 7,
-      "titular_fuente": "Alerta en las Cataratas del Iguazú: el río multiplicó su caudal y cerraron un acceso turístico - Radio Mitre",
-      "link_fuente": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUzdETEpkRWx2a1llQTh4QlpsWkdhT0oydm55U0RiLXYxUWptdkpPcGliQmJOc2o3NHFSMHVUbkJvandJeFBQUGFXaVhKMVozT05Qa1NRVmNaMUx6SFNJbl9oTlpoY1c1aURZcVNnVlJ1ZkNkSkYxTEFzQ1pYY0x1bHV4bXd5eXlkUkZDV0Vtd0hsVjNsNkcycEQyUmV3MFJwLVhseVh1SXBGVUhpZFFBdnAxQ0RCUTB4QmdPNHRTeW44TjhFYTkzNGNVaHJIQjdlelVR?oc=5",
-      "dias_hasta_corrientes_aprox": "4 a 7 dias",
-      "ultima_verificacion": "2026-12-05T23:37:45.097011+00:00"
+      "estado": "SIN_NOTICIAS_RECIENTES",
+      "detalle": "No se encontraron titulares recientes sobre apertura/cierre de vertedero.",
+      "ultima_verificacion": "2026-12-06T04:55:55.969590+00:00"
     },
     "yacyreta": {
       "nombre": "Yacyretá",
@@ -18,7 +14,7 @@
       "titular_fuente": "El Niño: abren las compuertas de Yacyretá y hay alerta por crecidas en Santa Fe, Entre Ríos, Corrientes y Misiones - Confirmado.com.ar",
       "link_fuente": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mZkE2Qm1aV0tFWVZUUENIa3VRRUlHTWZ4cEFFZVliVzdkVGF6b09welJvOWpMeE1nMXljNXRGdUYtdThXZ3ltZEdzTE9ZcHF3WThhMkdKTkQxSGxaSXRrMmtYWmpmRlVwQmc?oc=5",
       "dias_hasta_corrientes_aprox": "1 a 3 dias",
-      "ultima_verificacion": "2026-12-05T23:37:45.497975+00:00"
+      "ultima_verificacion": "2026-12-06T04:55:56.349506+00:00"
     }
   },
   "alerta_temprana": {
@@ -27,5 +23,5 @@
       "Yacyretá abrió vertedero hace 2 día(s) — posible subida del Paraná en Corrientes/Chaco en 1 a 3 dias."
     ]
   },
-  "actualizado": "2026-12-05T23:37:45.497994+00:00"
+  "actualizado": "2026-12-06T04:55:56.349524+00:00"
 }
