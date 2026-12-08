@@ -2,30 +2,26 @@
   "vertederos": {
     "itaipu": {
       "nombre": "Itaipú",
-      "estado": "CERRADO",
-      "fecha_evento": "2026-11-26T08:00:00+00:00",
-      "dias_desde_evento": 11,
-      "titular_fuente": "Cerraron accesos a las Cataratas del Iguazú tras una crecida récord del río por El Niño: qué zonas están afectadas - Perfil",
-      "link_fuente": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY1ZmbFZVUllhUUM0WFNHT0ZaaUhJZi04VDZrb1FOTFZMeWtUNG5xcVlpVlFRV09udkhBMlFsdWtzQ1hWYWx2WmFKWnN3UG5sZ0V0NGtzS1JwQXowSE9kM1VHTDZ3MWpQMXNUZF9CeExJNGtOanV6X2NEZzNGNTBGTDdObVBVWHZtWkxFNS1EUUk5WWJJWjlJNjllaGNfZ0NLQTVhTi1xQWRYMjhJUGVlQUtIaFB4eXRMNTlvVUE4Q0RlODg?oc=5",
-      "dias_hasta_corrientes_aprox": "4 a 7 dias",
-      "ultima_verificacion": "2026-12-08T05:55:21.638186+00:00"
+      "estado": "DESCONOCIDO",
+      "error": "No se pudo consultar noticias: HTTP Error 429: Too Many Requests",
+      "ultima_verificacion": "2026-12-08T17:29:06.667306+00:00"
     },
     "yacyreta": {
       "nombre": "Yacyretá",
       "estado": "ABIERTO",
       "fecha_evento": "2026-11-27T15:10:37+00:00",
-      "dias_desde_evento": 10,
+      "dias_desde_evento": 11,
       "titular_fuente": "Yacyretá abrió nuevamente sus 18 compuertas y sube el río Paraná en Ituzaingó - Energía Online",
       "link_fuente": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGNrOW5PNTExbl9qN09GeUFJM2U5YThfaC1pSVdyMGtoYWhPVEZEcnF3WmlDejNuWXROSkFoSWI4ZG1kQm93eTJfMVhLRHZOY01iQjZ3ell5X1BmcktkMGNVcm1lMDJyaEJJdDVBRl9ucXF2c192XzUzbjJiZlYzaFNfaHp5aVhlNGYwMUE0bFI2LS10TUs4UlZxeGFTYkgzc3RrcHY5T3RUdjQ?oc=5",
       "dias_hasta_corrientes_aprox": "1 a 3 dias",
-      "ultima_verificacion": "2026-12-08T05:55:22.036453+00:00"
+      "ultima_verificacion": "2026-12-08T17:29:07.167404+00:00"
     }
   },
   "alerta_temprana": {
     "hay_alerta": true,
     "avisos": [
-      "Yacyretá abrió vertedero hace 10 día(s) — posible subida del Paraná en Corrientes/Chaco en 1 a 3 dias."
+      "Yacyretá abrió vertedero hace 11 día(s) — posible subida del Paraná en Corrientes/Chaco en 1 a 3 dias."
     ]
   },
-  "actualizado": "2026-12-08T05:55:22.036472+00:00"
+  "actualizado": "2026-12-08T17:29:07.167423+00:00"
 }
