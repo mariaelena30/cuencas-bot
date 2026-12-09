@@ -2,9 +2,13 @@
   "vertederos": {
     "itaipu": {
       "nombre": "Itaipú",
-      "estado": "DESCONOCIDO",
-      "error": "No se pudo consultar noticias: HTTP Error 429: Too Many Requests",
-      "ultima_verificacion": "2026-12-08T17:29:06.667306+00:00"
+      "estado": "CERRADO",
+      "fecha_evento": "2026-11-26T08:00:00+00:00",
+      "dias_desde_evento": 12,
+      "titular_fuente": "El Niño provocó una histórica crecida en el río Iguazú y forzó el cierre de accesos en las Cataratas - La Voz del Interior",
+      "link_fuente": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUVE1SFhBT0d5Yk9UakNrVkhhNUlEVzhEcTNvSk1oZmU1TFpXbTVNLU1QVUZKLUJvR296UnRGVEhKV0dfTFBqQlk0Sl83VkFzRnl6S1lOMjVwSXNReXJWZkptZWNUeFVBeGlzT2xXMEZISEVwN2V3VUxiX3M3NXZyMVVnVW9Ba0NoazYzaXItcnpYRWZuTjA5MWFIbDVrODJuanlicHB0MjRNajh5czFlOTNYY3Rrc090MHI5dk5yQUx0TWll?oc=5",
+      "dias_hasta_corrientes_aprox": "4 a 7 dias",
+      "ultima_verificacion": "2026-12-09T03:03:59.694655+00:00"
     },
     "yacyreta": {
       "nombre": "Yacyretá",
@@ -14,7 +18,7 @@
       "titular_fuente": "Yacyretá abrió nuevamente sus 18 compuertas y sube el río Paraná en Ituzaingó - Energía Online",
       "link_fuente": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGNrOW5PNTExbl9qN09GeUFJM2U5YThfaC1pSVdyMGtoYWhPVEZEcnF3WmlDejNuWXROSkFoSWI4ZG1kQm93eTJfMVhLRHZOY01iQjZ3ell5X1BmcktkMGNVcm1lMDJyaEJJdDVBRl9ucXF2c192XzUzbjJiZlYzaFNfaHp5aVhlNGYwMUE0bFI2LS10TUs4UlZxeGFTYkgzc3RrcHY5T3RUdjQ?oc=5",
       "dias_hasta_corrientes_aprox": "1 a 3 dias",
-      "ultima_verificacion": "2026-12-08T17:29:07.167404+00:00"
+      "ultima_verificacion": "2026-12-09T03:04:00.062711+00:00"
     }
   },
   "alerta_temprana": {
@@ -23,5 +27,5 @@
       "Yacyretá abrió vertedero hace 11 día(s) — posible subida del Paraná en Corrientes/Chaco en 1 a 3 dias."
     ]
   },
-  "actualizado": "2026-12-08T17:29:07.167423+00:00"
+  "actualizado": "2026-12-09T03:04:00.062728+00:00"
 }
