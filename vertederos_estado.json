@@ -2,30 +2,20 @@
   "vertederos": {
     "itaipu": {
       "nombre": "Itaipú",
-      "estado": "CERRADO",
-      "fecha_evento": "2026-11-26T08:00:00+00:00",
-      "dias_desde_evento": 14,
-      "titular_fuente": "El Niño provocó una histórica crecida en el río Iguazú y forzó el cierre de accesos en las Cataratas - La Voz del Interior",
-      "link_fuente": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUVE1SFhBT0d5Yk9UakNrVkhhNUlEVzhEcTNvSk1oZmU1TFpXbTVNLU1QVUZKLUJvR296UnRGVEhKV0dfTFBqQlk0Sl83VkFzRnl6S1lOMjVwSXNReXJWZkptZWNUeFVBeGlzT2xXMEZISEVwN2V3VUxiX3M3NXZyMVVnVW9Ba0NoazYzaXItcnpYRWZuTjA5MWFIbDVrODJuanlicHB0MjRNajh5czFlOTNYY3Rrc090MHI5dk5yQUx0TWll?oc=5",
-      "dias_hasta_corrientes_aprox": "4 a 7 dias",
-      "ultima_verificacion": "2026-12-10T12:09:06.335787+00:00"
+      "estado": "DESCONOCIDO",
+      "error": "No se pudo consultar noticias: HTTP Error 503: Service Unavailable",
+      "ultima_verificacion": "2026-12-11T08:45:10.442925+00:00"
     },
     "yacyreta": {
       "nombre": "Yacyretá",
-      "estado": "ABIERTO",
-      "fecha_evento": "2026-11-27T08:00:00+00:00",
-      "dias_desde_evento": 13,
-      "titular_fuente": "Yacyretá abrió nuevamente sus 18 compuertas y sube el río Paraná en Ituzaingó - Energía Online",
-      "link_fuente": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGNrOW5PNTExbl9qN09GeUFJM2U5YThfaC1pSVdyMGtoYWhPVEZEcnF3WmlDejNuWXROSkFoSWI4ZG1kQm93eTJfMVhLRHZOY01iQjZ3ell5X1BmcktkMGNVcm1lMDJyaEJJdDVBRl9ucXF2c192XzUzbjJiZlYzaFNfaHp5aVhlNGYwMUE0bFI2LS10TUs4UlZxeGFTYkgzc3RrcHY5T3RUdjQ?oc=5",
-      "dias_hasta_corrientes_aprox": "1 a 3 dias",
-      "ultima_verificacion": "2026-12-10T12:09:06.613750+00:00"
+      "estado": "DESCONOCIDO",
+      "error": "No se pudo consultar noticias: HTTP Error 503: Service Unavailable",
+      "ultima_verificacion": "2026-12-11T08:45:16.931703+00:00"
     }
   },
   "alerta_temprana": {
-    "hay_alerta": true,
-    "avisos": [
-      "Yacyretá abrió vertedero hace 13 día(s) — posible subida del Paraná en Corrientes/Chaco en 1 a 3 dias."
-    ]
+    "hay_alerta": false,
+    "avisos": []
   },
-  "actualizado": "2026-12-10T12:09:06.613769+00:00"
+  "actualizado": "2026-12-11T08:45:16.931872+00:00"
 }
