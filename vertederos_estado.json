@@ -2,20 +2,31 @@
   "vertederos": {
     "itaipu": {
       "nombre": "Itaipú",
-      "estado": "DESCONOCIDO",
-      "error": "No se pudo consultar noticias: HTTP Error 503: Service Unavailable",
-      "ultima_verificacion": "2026-12-11T08:45:10.442925+00:00"
+      "estado": "ABIERTO",
+      "fecha_evento": "2026-12-11T21:44:04+00:00",
+      "dias_desde_evento": 0,
+      "titular_fuente": "ITAIPÚ ABRIÓ DOS DE SUS CANALETAS Y ALERTA POR NUEVA CRECIDA DEL PARANÁ - MisionesOnline",
+      "link_fuente": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3WVBrbzdpclVWME5CYm8wMm5hTUxWdGRlbnVqa2NkcUJIWnJ4V18ydkYxNHp5ajUyTmxUTHNHbWdjZm5aeDBTXzkxemt1ZjVkWWZ1UEJKeG5NSEpyTFVEbW1DOEM4ak54dXBWTTg1NnBfcUM4bjQ2VXM2YUdOTTQ?oc=5",
+      "dias_hasta_corrientes_aprox": "4 a 7 dias",
+      "ultima_verificacion": "2026-12-12T04:49:18.449897+00:00"
     },
     "yacyreta": {
       "nombre": "Yacyretá",
-      "estado": "DESCONOCIDO",
-      "error": "No se pudo consultar noticias: HTTP Error 503: Service Unavailable",
-      "ultima_verificacion": "2026-12-11T08:45:16.931703+00:00"
+      "estado": "ABIERTO",
+      "fecha_evento": "2026-11-27T10:09:26+00:00",
+      "dias_desde_evento": 14,
+      "titular_fuente": "Yacyretá abrió 18 compuertas ante un nuevo incremento del caudal del Paraná - Diario Noticias De La Calle de Misiones",
+      "link_fuente": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNelg0SVF6N1BMVzQ1c3hEVjNNNFllYjJHSm03bGJuY2RTd3RkaDBvbnpaR25tS0ZkQUtzOGY1MVhvNVJ1YnJ2b1BpT0loME5TREhMLVRHYmpyLW5OYXlTTUFNeDdKZFhmb1lfWVRNQVRmV1cwemxnOVYwa1U4c3YtNUZhcDBRTzUxS2c3aGVGQkNma18yUnJ0STRVVmZxMUJkX1JhbGVZTWlpalpTak44YkU4OWY3NDh1cXdMYVp3OVY5amJlTXkxWng0M2pRNEhQTzRaSDlB0gHbAUFVX3lxTE4yTjBkdXYtaDZ1d0REOXhDSllFTlcwUXk1cVIyTjQ5aEo0dVNpRlNCbkZ4TE04NS1hd1NfcDZQUmJsSUhYOG9zMHpOTGpVRlVMYXBDVDRCYkZBbU1wSUJ2SWtPZEZLS2lINEtYWnVGZ1UxNlBqd3V2M2dBQ0diMnhwcWVsNWNCZzZPZEFJOS1GMjdOV2hlbjdhb1NrRVNfb2NhdnV2U2Q1UzRjRU16NXBLbXFaVWhkdVRLNDB5elVZSHJnQV9ZSUhYY3R2N3lOcG96VEktLVNXZ2hJZw?oc=5",
+      "dias_hasta_corrientes_aprox": "1 a 3 dias",
+      "ultima_verificacion": "2026-12-12T04:49:18.936111+00:00"
     }
   },
   "alerta_temprana": {
-    "hay_alerta": false,
-    "avisos": []
+    "hay_alerta": true,
+    "avisos": [
+      "Itaipú abrió vertedero hace 0 día(s) — posible subida del Paraná en Corrientes/Chaco en 4 a 7 dias.",
+      "Yacyretá abrió vertedero hace 14 día(s) — posible subida del Paraná en Corrientes/Chaco en 1 a 3 dias."
+    ]
   },
-  "actualizado": "2026-12-11T08:45:16.931872+00:00"
+  "actualizado": "2026-12-12T04:49:18.936129+00:00"
 }
