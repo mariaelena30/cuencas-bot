@@ -4,11 +4,11 @@
       "nombre": "Itaipú",
       "estado": "ABIERTO",
       "fecha_evento": "2026-12-11T08:00:00+00:00",
-      "dias_desde_evento": 9,
+      "dias_desde_evento": 10,
       "titular_fuente": "ITAIPÚ ABRIÓ DOS DE SUS CANALETAS Y ALERTA POR NUEVA CRECIDA DEL PARANÁ - MisionesOnline",
       "link_fuente": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3WVBrbzdpclVWME5CYm8wMm5hTUxWdGRlbnVqa2NkcUJIWnJ4V18ydkYxNHp5ajUyTmxUTHNHbWdjZm5aeDBTXzkxemt1ZjVkWWZ1UEJKeG5NSEpyTFVEbW1DOEM4ak54dXBWTTg1NnBfcUM4bjQ2VXM2YUdOTTQ?oc=5",
       "dias_hasta_corrientes_aprox": "4 a 7 dias",
-      "ultima_verificacion": "2026-12-21T03:13:22.451811+00:00"
+      "ultima_verificacion": "2026-12-21T13:51:21.255081+00:00"
     },
     "yacyreta": {
       "nombre": "Yacyretá",
@@ -18,14 +18,14 @@
       "titular_fuente": "Yacyretá abrió compuertas y el río Paraná crecerá de forma acelerada - Radio Facundo Quiroga",
       "link_fuente": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdjBSZHVhU2RLVjBXQy1IeW9BeVhqQzRCN1FVMG8tSjRGZXBlTTVkSnVtM29RN2R3Tm1SdWc1TWlxeU9HVWdNTW0tUUFaaWVDdDBYTFNpSVhHVXEwd1l2cjA4YVJoVU5GMk1GWURNcXZuWjBITmVYUk1TcFZWNHh4enFnaW9scnVCRlJFbTZ2NkdwYnd0VVFBU1FHZDg?oc=5",
       "dias_hasta_corrientes_aprox": "1 a 3 dias",
-      "ultima_verificacion": "2026-12-21T03:13:22.767600+00:00"
+      "ultima_verificacion": "2026-12-21T13:51:21.609288+00:00"
     }
   },
   "alerta_temprana": {
     "hay_alerta": true,
     "avisos": [
-      "Itaipú abrió vertedero hace 9 día(s) — posible subida del Paraná en Corrientes/Chaco en 4 a 7 dias."
+      "Itaipú abrió vertedero hace 10 día(s) — posible subida del Paraná en Corrientes/Chaco en 4 a 7 dias."
     ]
   },
-  "actualizado": "2026-12-21T03:13:22.767621+00:00"
+  "actualizado": "2026-12-21T13:51:21.609308+00:00"
 }
