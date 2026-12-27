@@ -2,30 +2,20 @@
   "vertederos": {
     "itaipu": {
       "nombre": "Itaipú",
-      "estado": "ABIERTO",
-      "fecha_evento": "2026-12-11T08:00:00+00:00",
-      "dias_desde_evento": 15,
-      "titular_fuente": "ITAIPÚ ABRIÓ DOS DE SUS CANALETAS Y ALERTA POR NUEVA CRECIDA DEL PARANÁ - MisionesOnline",
-      "link_fuente": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3WVBrbzdpclVWME5CYm8wMm5hTUxWdGRlbnVqa2NkcUJIWnJ4V18ydkYxNHp5ajUyTmxUTHNHbWdjZm5aeDBTXzkxemt1ZjVkWWZ1UEJKeG5NSEpyTFVEbW1DOEM4ak54dXBWTTg1NnBfcUM4bjQ2VXM2YUdOTTQ?oc=5",
-      "dias_hasta_corrientes_aprox": "4 a 7 dias",
-      "ultima_verificacion": "2026-12-26T21:13:57.316547+00:00"
+      "estado": "DESCONOCIDO",
+      "error": "No se pudo consultar noticias: HTTP Error 503: Service Unavailable",
+      "ultima_verificacion": "2026-12-27T03:32:44.618345+00:00"
     },
     "yacyreta": {
       "nombre": "Yacyretá",
-      "estado": "ABIERTO",
-      "fecha_evento": "2026-11-27T08:00:00+00:00",
-      "dias_desde_evento": 29,
-      "titular_fuente": "Yacyretá abrió nuevamente sus 18 compuertas y sube el río Paraná en Ituzaingó - Energía Online",
-      "link_fuente": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGNrOW5PNTExbl9qN09GeUFJM2U5YThfaC1pSVdyMGtoYWhPVEZEcnF3WmlDejNuWXROSkFoSWI4ZG1kQm93eTJfMVhLRHZOY01iQjZ3ell5X1BmcktkMGNVcm1lMDJyaEJJdDVBRl9ucXF2c192XzUzbjJiZlYzaFNfaHp5aVhlNGYwMUE0bFI2LS10TUs4UlZxeGFTYkgzc3RrcHY5T3RUdjQ?oc=5",
-      "dias_hasta_corrientes_aprox": "1 a 3 dias",
-      "ultima_verificacion": "2026-12-26T21:13:57.663781+00:00"
+      "estado": "DESCONOCIDO",
+      "error": "No se pudo consultar noticias: HTTP Error 503: Service Unavailable",
+      "ultima_verificacion": "2026-12-27T03:32:52.643296+00:00"
     }
   },
   "alerta_temprana": {
-    "hay_alerta": true,
-    "avisos": [
-      "Itaipú abrió vertedero hace 15 día(s) — posible subida del Paraná en Corrientes/Chaco en 4 a 7 dias."
-    ]
+    "hay_alerta": false,
+    "avisos": []
   },
-  "actualizado": "2026-12-26T21:13:57.663799+00:00"
+  "actualizado": "2026-12-27T03:32:52.643454+00:00"
 }
