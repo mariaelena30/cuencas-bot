@@ -8,22 +8,22 @@
       "titular_fuente": "ITAIPÚ ABRIÓ DOS DE SUS CANALETAS Y ALERTA POR NUEVA CRECIDA DEL PARANÁ - MisionesOnline",
       "link_fuente": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3WVBrbzdpclVWME5CYm8wMm5hTUxWdGRlbnVqa2NkcUJIWnJ4V18ydkYxNHp5ajUyTmxUTHNHbWdjZm5aeDBTXzkxemt1ZjVkWWZ1UEJKeG5NSEpyTFVEbW1DOEM4ak54dXBWTTg1NnBfcUM4bjQ2VXM2YUdOTTQ?oc=5",
       "dias_hasta_corrientes_aprox": "4 a 7 dias",
-      "ultima_verificacion": "2026-12-28T15:09:18.927792+00:00"
+      "ultima_verificacion": "2026-12-29T01:22:31.308646+00:00"
     },
     "yacyreta": {
       "nombre": "Yacyretá",
       "estado": "CERRADO",
       "fecha_evento": "2026-12-22T19:45:54+00:00",
-      "dias_desde_evento": 5,
+      "dias_desde_evento": 6,
       "titular_fuente": "Por el cierre del paso fronterizo en Clorinda, Yacyretá amplió el horario del cruce entre Ituzaingó y Ayolas - Diario TAG",
       "link_fuente": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbDJtWkxteGI1VWFoV2hUb0RWRWxVd25aM095a0Z2eWFYZTZFbkRSbVhmMFlfdGR3cDFJTENZd1pzb0pzTDQ2cHhla1FyOE1Obml1WklFeTZiUjZvZGlma254WXRIWXV6QXpsZ0VNOEVTZ2RsNnBhNjl5MkRHX2Uyb1d2V2JQRjRuRmt5U2FJcm9kd0pPZjk0VFVKQmN0TkVrbFlHSFBlZVlqX0ozcXVKanp2VGg1Q0JsSktib1I3Z3oxTzY2Sl9oNTRsVzgtYnJobXQ5V2NSUQ?oc=5",
       "dias_hasta_corrientes_aprox": "1 a 3 dias",
-      "ultima_verificacion": "2026-12-28T15:09:19.229398+00:00"
+      "ultima_verificacion": "2026-12-29T01:22:31.678695+00:00"
     }
   },
   "alerta_temprana": {
     "hay_alerta": false,
     "avisos": []
   },
-  "actualizado": "2026-12-28T15:09:19.229416+00:00"
+  "actualizado": "2026-12-29T01:22:31.678714+00:00"
 }
