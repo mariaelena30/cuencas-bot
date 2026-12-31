@@ -8,22 +8,22 @@
       "titular_fuente": "ITAIPÚ ABRIÓ DOS DE SUS CANALETAS Y ALERTA POR NUEVA CRECIDA DEL PARANÁ - MisionesOnline",
       "link_fuente": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3WVBrbzdpclVWME5CYm8wMm5hTUxWdGRlbnVqa2NkcUJIWnJ4V18ydkYxNHp5ajUyTmxUTHNHbWdjZm5aeDBTXzkxemt1ZjVkWWZ1UEJKeG5NSEpyTFVEbW1DOEM4ak54dXBWTTg1NnBfcUM4bjQ2VXM2YUdOTTQ?oc=5",
       "dias_hasta_corrientes_aprox": "4 a 7 dias",
-      "ultima_verificacion": "2026-12-31T13:41:30.038296+00:00"
+      "ultima_verificacion": "2026-12-31T22:58:01.075352+00:00"
     },
     "yacyreta": {
       "nombre": "Yacyretá",
       "estado": "CERRADO",
-      "fecha_evento": "2026-12-21T08:00:00+00:00",
+      "fecha_evento": "2026-12-21T22:20:00+00:00",
       "dias_desde_evento": 10,
       "titular_fuente": "Crecida histórica del río Paraná en Barranqueras: más de 1.700 vecinos resisten el avance del agua y el puerto cierra sus compuertas - Chaco On Line",
       "link_fuente": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORTgzNmgwS2JzbU42UnBFQTcxc2x3TUlfQ3IwSndZRjFYYmFUQ2ladzlDODhYT0ZqSXhDNkZoSVNQcGlncVNvTG5sX0ZNVjZDMWNyUzBKX3JRUVVleG85XzJUbWtFN1VxbklzZ1RYNGtTX05PUmhFbjl0N0pGcndka3BVUWsxMHh4NkMwems1T0FOMDlTNUFNNmhudmN0WGF1QzB1T3VkVDg2d0kxNU13VXhCWFJTSURCNWpvU1lPMHnSAbgBQVVfeXFMTTFZOE1ldTNVOXBGdkxadmtCQ1BnQ2JGM0xqZWp6amRNcjFaeWg0RE5ObDZDWEhLRHF3SFNUc0tRdTZMZjZPa21FNWlnY0VmY19vMU9BbnVMaFlFX0t6RXRaWFh4d0UzWGhaakxhX1o0U2FxTkJ2TWZzTDVubFNOcVBuY1VUR0FXRHVyamZCajJwcXBuR3k1V1RsQ0VaSFRNb2FZVUV4bTNkUVpocmVPR2lhLWJWT1ZQYg?oc=5",
       "dias_hasta_corrientes_aprox": "1 a 3 dias",
-      "ultima_verificacion": "2026-12-31T13:41:30.315174+00:00"
+      "ultima_verificacion": "2026-12-31T22:58:01.432484+00:00"
     }
   },
   "alerta_temprana": {
     "hay_alerta": false,
     "avisos": []
   },
-  "actualizado": "2026-12-31T13:41:30.315193+00:00"
+  "actualizado": "2026-12-31T22:58:01.432506+00:00"
 }
